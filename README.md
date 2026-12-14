@@ -1,0 +1,2 @@
+- Founding Member of Technical Staff at [UniversalAGI](https://www.universalagi.com/)
+- Previously Software Engineering Intern at AWS
