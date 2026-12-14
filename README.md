@@ -1,3 +1,3 @@
 - Founding Member of Technical Staff (engineer #2) at [UniversalAGI](https://www.universalagi.com/) — end-to-end GPU compute stack for physics numerical solvers & 7-figure enterprise/government deployments
 - Previously Winter Tech Fellow at Palantir (AIP), SWE Intern at AWS, SWE Intern at Michelin
-- Formal verification & mathematics: [Lean 4 proof & 6-page preprint for DHS Question 3.13](https://github.com/ahluwalij/dhs-q313-lean), merged Azure GPU PRs in [SkyPilot](https://github.com/skypilot-org/skypilot/pulls?q=is%3Apr+author%3Aahluwalij+is%3Amerged), and 159 accepted record spherical codes on [spherical-codes.org](https://spherical-codes.org/)
+- Formal verification & systems: [Lean 4 proof & 6-page preprint for DHS Question 3.13](https://github.com/ahluwalij/dhs-q313-lean) and merged Azure GPU PRs in [SkyPilot](https://github.com/skypilot-org/skypilot/pulls?q=is%3Apr+author%3Aahluwalij+is%3Amerged)
