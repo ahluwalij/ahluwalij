@@ -1,3 +1,6 @@
-- Founding Member of Technical Staff (engineer #2) at [UniversalAGI](https://www.universalagi.com/) — end-to-end GPU compute stack for physics numerical solvers & 7-figure enterprise/government deployments
-- Previously Winter Tech Fellow at Palantir (AIP), SWE Intern at AWS, SWE Intern at Michelin
-- Formal verification & systems: [Lean 4 proof & 6-page preprint for DHS Question 3.13](https://github.com/ahluwalij/dhs-q313-lean), [5 open SMT solver PRs in Z3 (#12138–#12142)](https://github.com/Z3Prover/z3/pulls?q=is%3Apr+author%3Aahluwalij), and [merged Azure GPU PRs in SkyPilot](https://github.com/skypilot-org/skypilot/pulls?q=is%3Apr+author%3Aahluwalij+is%3Amerged)
+I joined [UniversalAGI](https://www.universalagi.com/) as its second engineer. I build the infrastructure that runs physics simulations across GPU fleets, from machine compatibility and job scheduling to monitoring and recovery.
+
+- **GPU infrastructure** · My merged SkyPilot work covers [private Azure images](https://github.com/skypilot-org/skypilot/pull/9843), [managed identity for container pulls](https://github.com/skypilot-org/skypilot/pull/10148) and [A10 driver compatibility](https://github.com/skypilot-org/skypilot/pull/10469).
+- **Formal methods** · I wrote a [Lean 4 formalization and preprint on DHS Question 3.13](https://github.com/ahluwalij/dhs-q313-lean). My [proposed Z3 patches](https://github.com/Z3Prover/z3/pulls?q=is%3Apr+author%3Aahluwalij) cover arrays, sequences and bit-vectors.
+
+Previously a Winter Engineering Fellow at Palantir and a software engineering intern at AWS and Michelin. [More about me](https://www.jasdeepahluwalia.com/about)
